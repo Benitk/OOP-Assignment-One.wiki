@@ -1,6 +1,6 @@
 Project source can be downloaded from https://github.com/Benitk/OOP-Assignment-One.git
 
-Please notice that we use Gson to read json files in our Function_GUI class therfore we add
+Please notice that we use Gson to read json files in our Function_GUI class therefore we add
 gson-2.8.6.jar
 
 For add it to eclipse Project please do:
