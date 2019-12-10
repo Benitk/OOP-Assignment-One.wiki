@@ -1,6 +1,7 @@
 ## Draw 
 --- 
-this class used for drawing functions using StdDraw Api
+This class Draws all the functions in the collection with stdDraw api in a GUI window using the
+given parameters for the GUI windo and the range & resolution.
+using array of colors to generate new color for each function,
+up to eight then return to the first color.
 
-#### Draw methods
------
