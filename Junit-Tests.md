@@ -1,1 +1,0 @@
-Each main class has an Junit tester that check every public method in this Project. 
